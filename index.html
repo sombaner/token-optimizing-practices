@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Token-optimizer · Understand &amp; cost token optimization for AI workloads</title>
+  <meta name="description" content="A static, interactive showcase for understanding, visualizing, and costing token optimization across AI coding workloads — scenarios, an interactive framework, a pricing calculator, and a model-selection playbook." />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="app" class="app-shell"></div>
+
+  <noscript>
+    <div style="max-width:640px;margin:4rem auto;padding:0 1.5rem;font-family:system-ui,sans-serif;color:#1a1a2e;">
+      <h1>Token-optimizer</h1>
+      <p>This interactive showcase requires JavaScript. It is a fully static application — no
+      data leaves your browser. Enable JavaScript and reload to explore token-optimization
+      scenarios, the framework diagram, the cost calculator, and the model-selection playbook.</p>
+    </div>
+  </noscript>
+
+  <!-- Data layer — declarative content & configuration -->
+  <script src="data/pricing.js"></script>
+  <script src="data/scenarios.js"></script>
+  <script src="data/playbook.js"></script>
+  <script src="data/ui-config.js"></script>
+
+  <!-- Core layer — plumbing -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/router.js"></script>
+
+  <!-- View layer — one module per section -->
+  <script src="js/views/hero.js"></script>
+  <script src="js/views/scenarios.js"></script>
+  <script src="js/views/diagram.js"></script>
+  <script src="js/views/calculator.js"></script>
+  <script src="js/views/playbook.js"></script>
+  <script src="js/views/extensibility.js"></script>
+
+  <!-- Bootstrap -->
+  <script src="js/app.js"></script>
+</body>
+</html>
